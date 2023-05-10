@@ -11,27 +11,27 @@ Teléfono: 70895672
 Comunicadora estratégica con experiencia en el sector de comunicación y marketing. Habilidad para desarrollar estrategias de comunicación efectivas y manejar proyectos de principio a fin.
 
 ## EDUCACIÓN  
-- Licenciatura en Comunicación Audiovisual, Universidad Católica Diakonia, [fecha de graduación]
-- Diplomado en Producción para Cine, [nombre de la institución], [fecha de finalización]
-- Diplomado en Gerencia de Producción para Cine Publicitario, [nombre de la institución], [fecha de finalización]
-- Diplomado en Gerencia de Producción, [nombre de la institución], [fecha de finalización]
-- Bachiller en Humanidades, Colegio Domingo Savio, [fecha de graduación]
+- Licenciatura en Comunicación Audiovisual, Universidad Católica Diakonia.
+- Diplomado en Producción para Cine.
+- Diplomado en Gerencia de Producción para Cine Publicitario.
+- Diplomado en Gerencia de Producción.
+- Bachiller en Humanidades, Colegio Domingo Savio.
 
 ## EXPERIENCIA LABORAL  
-- Comunicador Estratégico, Alcaldía Municipal, [fecha de inicio] - [fecha de finalización]
+- Comunicador Estratégico, Alcaldía Municipal.
   - Desarrollo de estrategias de comunicación para campañas políticas y programas gubernamentales.
   - Coordinación de equipos de trabajo para la producción de materiales de comunicación.
   - Gestión de relaciones con medios de comunicación y periodistas.
-- Comunicador Estratégico, Lecar y Valentius, [fecha de inicio] - [fecha de finalización]
+- Comunicador Estratégico, Lecar y Valentius.
   - Desarrollo de estrategias de comunicación para clientes en diversos sectores.
   - Creación de contenidos para redes sociales y sitios web.
   - Diseño y ejecución de campañas publicitarias.
   - Trabajo realizado en las cuentas de Instagram de Lecar Bolivia, Valentius Bolivia, y Fresh Paleta.
-- Asistente de Comunicación, Ministerio de Energía. AETN, [fecha de inicio] - [fecha de finalización]
+- Asistente de Comunicación, Ministerio de Energía. AETN.
   - Apoyo en la gestión de comunicación interna y externa.
   - Organización de eventos y presentaciones públicas.
   - Elaboración de contenidos para medios digitales.
-- Productora, Canal Pat, [fecha de inicio] - [fecha de finalización]
+- Productora, Canal Pat.
   - Coordinación de la producción de programas televisivos.
   - Planificación de contenido y logística de grabaciones.
   - Edición y postproducción de materiales audiovisuales.
