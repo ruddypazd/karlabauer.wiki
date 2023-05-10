@@ -43,5 +43,8 @@ Comunicadora estratégica con experiencia en el sector de comunicación y market
 - Coordinación de equipos de trabajo
 - Comunicación efectiva y relaciones públicas
 
-## REFERENCIAS
-Disponibles a petición.
+## Trabajos realizados
+- https://www.instagram.com/lecarbolivia/
+- https://www.instagram.com/valentiusbolivia/
+- https://www.instagram.com/freshpaleta/
+- https://www.instagram.com/p/B1Tkp9IJmyx/
