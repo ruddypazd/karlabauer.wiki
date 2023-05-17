@@ -1,6 +1,7 @@
 # Curriculum Vitae
 
-![Screenshot from 2023-05-09 22-58-08](https://github.com/ruddypazd/karlabauer/assets/7370358/b2400327-22a8-4fd1-84c6-2b51aed9bd35)
+![IMG-20230517-WA0013](https://github.com/ruddypazd/karlabauer/assets/7370358/23f89d81-b532-4fe0-be10-a56e0760c328)
+
 
 # KARLA NICOLE BAUER MENDEZ
 Condominio Centurias Casa #99  
